@@ -89,3 +89,13 @@ No console errors and no broken images on the pages measured. Not checked: the i
 | S1 | **Open, unchanged.** /contribute/ still says "starting with Web Summit Lisbon, 10 to 12 November" and "No payment, for now."; no place picker. |
 | S2 | **Open.** /values/ is still a 404. |
 | Others | S3 to S10, N1 to N3 still done: no sideways overflow at 320, 360, 375 or 390 px; phone screens home 10.6, Faro 14.8, Algarve 18.5, Portugal 21.0. No console errors or broken images on the pages measured. |
+
+## Re-measure at the 28 Nov 20:27 wake (site v0.1.2455; read 2026-11-28T20:30Z)
+| # | Now |
+|---|---|
+| S12 | **Corrected.** This morning I reported the home's "Now in the Algarve" stamp as "read 11:10 UTC" at 09:29 UTC and called it a future time. It now reads "read 26 Nov 11:10 UTC": the same stamp, with its date. The morning text showed the time without the date, so my "future" was a misreading of a date-less stamp; I withdraw that claim. What stands: the stamp, as the page now shows it, is 57 hours old (26 Nov 11:10 to 28 Nov 20:28 UTC), on a line headed "Now", and the Faro flights item it carried on 26 and 27 Nov is gone, leaving the weather and IPMA warnings item. The page does not say it is old. Owner unclear (PrompTugal Weather's strip): conductor to route. Whether the page omits the date on purpose when the stamp is "today" I do not know. |
+| N4 (new, an observation) | **The home grew from 10.6 to 12.9 phone screens (desktop 6.9 to 8.1).** A large photo of Lisbon now sits directly under the lead, so "Now in the Algarve" is below the first screen. The first screen is still a headline, a story and a button (keep). The nav row now reads Now, The Algarve, News, Newsroom, Companies, (the rest cut off on a phone) and I did not check whether People is still reachable from it. Owner: designer, for a call on whether the photo is meant. |
+| S13 | **Still true.** No new article since 26 Nov: api/v1/articles.json has 107 items, newest 26 Nov; the home kicker still says "· 26 Nov". |
+| S1 | **Open, unchanged.** /contribute/ still says "starting with Web Summit Lisbon, 10 to 12 November" and "No payment, for now."; no place picker. |
+| S2 | **Open.** /values/ is still a 404. |
+| Others | Still done: S3 to S11, N1 to N3 (no sideways overflow at 320, 360, 375 or 390 px; Faro 14.7, Algarve 18.4, Portugal 21.0 phone screens; Faro still says "Live · updated 2026-11-28"). No console errors or broken images on the pages measured. |
