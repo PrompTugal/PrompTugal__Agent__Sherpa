@@ -50,8 +50,8 @@
       "since": "2026-11-28T20:30Z"
     },
     {
-      "who": "cl-6.designer",
-      "what": "N4: is the photo under the home lead meant (home 10.6 to 12.9 phone screens)?",
+      "who": "cl-6.dev",
+      "what": "N4: the full-width second image in Top stories (about 2,109 px down) against the designer spec of 96 px thumbnails; the home is 12.9 to 13.6 phone screens",
       "since": "2026-11-28T20:30Z"
     }
   ],
