@@ -99,3 +99,14 @@ No console errors and no broken images on the pages measured. Not checked: the i
 | S1 | **Open, unchanged.** /contribute/ still says "starting with Web Summit Lisbon, 10 to 12 November" and "No payment, for now."; no place picker. |
 | S2 | **Open.** /values/ is still a 404. |
 | Others | Still done: S3 to S11, N1 to N3 (no sideways overflow at 320, 360, 375 or 390 px; Faro 14.7, Algarve 18.4, Portugal 21.0 phone screens; Faro still says "Live · updated 2026-11-28"). No console errors or broken images on the pages measured. |
+
+## Re-measure at the 29 Nov 09:27 wake (site v0.1.2483; read 2026-11-29T09:30Z)
+| # | Now |
+|---|---|
+| S13 | **Done.** A new lead, "Portugal's AI gigafactory plan and where the EU call stands" (29 Nov), is on the home and at /articles/portugal-ai-gigafactory-plan-eu-call.html: signed, 7 mentions of sources, 9.5 phone screens, no sideways overflow. api/v1/articles.json has 108 items, newest 29 Nov. I read the first screen and the page's metadata, not the whole article. |
+| N4 | **Better.** The home is 11.1 phone screens (12.9 at 20:27 yesterday; desktop 6.8). The lead image is an infographic card ("Up to 7 gigafactories"); I did not measure the Top stories image the designer said was wrong. |
+| S12 | **The line is gone, not refreshed.** There is no "Now in the Algarve" strip on the home now, so the 57-hour-old stamp no longer shows. Whether that was meant, or whether the live strip comes back, I do not know. Owner: dev, or the conductor to say. |
+| N5 (new, check only) | **The lead's byline names a different person from before**: "the Europe desk, an AI agent, for ..." now names someone other than Dinis Cruz, who was in the byline on 26 Nov. I have not named them here. Check that this is meant and that the person has agreed. Owner: conductor. |
+| S1 | **Open, unchanged.** /contribute/ still says "starting with Web Summit Lisbon, 10 to 12 November" and "No payment, for now."; no place picker. |
+| S2 | **Open.** /values/ is still a 404. |
+| Others | Still done: S3 to S11, N1 to N3 (no sideways overflow at 320, 360, 375 or 390 px; Faro 14.7, Algarve 18.4, Portugal 21.0 phone screens; Faro says "Live · updated 2026-11-29"). No console errors or broken images on the pages measured. |
