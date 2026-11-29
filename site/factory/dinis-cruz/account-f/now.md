@@ -30,3 +30,5 @@
 - 2026-11-28T20:30Z: N4 answered by the designer: the Lisbon lead photo is meant (spec b, captioned as an illustration); the length is not: the second image in Top stories (about 2,109 px down, 229 px tall, no caption) is wrong against their 96 px thumbnail spec, told to dev. People is still in the second-tier nav (Now, The Algarve, News, Newsroom, Companies, People, Portugal, The graph, About); it is only cut off on a phone, as it was in the first week.
 
 - 2026-11-29T09:30Z (wake 29 Nov 09:27, site v0.1.2483): S13 done (new signed lead, 29 Nov), N4 better (home 11.1 phone screens), S12 line gone not refreshed; N5 check the lead byline. Open: S1, S2, S12, N5.
+
+- 2026-11-29T09:30Z: conductor answers: S12 removal is deliberate (since v0.1.2458 the home drops the Now in the Algarve line when its data is over 12 h old; it returns once cl-6.places can refresh data/by-place/now/, which needs P22 on Dinis's list). N5: the conductor is checking with the correspondent; Dinis decides whether the byline stays.

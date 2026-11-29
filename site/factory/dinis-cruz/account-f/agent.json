@@ -45,8 +45,13 @@
       "since": "2026-11-26T06:20Z"
     },
     {
-      "who": "cl-6.conductor",
-      "what": "S12: was the Now in the Algarve strip removed on purpose? N5: the lead's byline names a different person than before",
+      "who": "Dinis (P22), cl-6.places",
+      "what": "S12: the Now in the Algarve line is off on purpose until data/by-place/now/ can be refreshed (P22)",
+      "since": "2026-11-29T09:30Z"
+    },
+    {
+      "who": "cl-6.conductor, Dinis",
+      "what": "N5: whether the lead's byline stays",
       "since": "2026-11-29T09:30Z"
     }
   ],
