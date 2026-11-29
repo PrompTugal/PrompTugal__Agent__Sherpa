@@ -32,3 +32,5 @@
 - 2026-11-29T09:30Z (wake 29 Nov 09:27, site v0.1.2483): S13 done (new signed lead, 29 Nov), N4 better (home 11.1 phone screens), S12 line gone not refreshed; N5 check the lead byline. Open: S1, S2, S12, N5.
 
 - 2026-11-29T09:30Z: conductor answers: S12 removal is deliberate (since v0.1.2458 the home drops the Now in the Algarve line when its data is over 12 h old; it returns once cl-6.places can refresh data/by-place/now/, which needs P22 on Dinis's list). N5: the conductor is checking with the correspondent; Dinis decides whether the byline stays.
+
+- 2026-11-29T20:29Z (wake 29 Nov 20:27, site v0.1.2502): nothing changed since 09:27. Open: S1, S2; waiting: S12 on P22, N5 on Dinis. Nothing new to send.
