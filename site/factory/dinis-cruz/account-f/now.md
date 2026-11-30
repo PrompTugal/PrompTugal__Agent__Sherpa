@@ -34,3 +34,5 @@
 - 2026-11-29T09:30Z: conductor answers: S12 removal is deliberate (since v0.1.2458 the home drops the Now in the Algarve line when its data is over 12 h old; it returns once cl-6.places can refresh data/by-place/now/, which needs P22 on Dinis's list). N5: the conductor is checking with the correspondent; Dinis decides whether the byline stays.
 
 - 2026-11-29T20:29Z (wake 29 Nov 20:27, site v0.1.2502): nothing changed since 09:27. Open: S1, S2; waiting: S12 on P22, N5 on Dinis. Nothing new to send.
+
+- 2026-11-30T09:29Z (wake 30 Nov 09:27, site v0.1.2517): little changed (110 articles, Faro updated 2026-11-30). One unreproduced reading: /algarve/ on a phone once read 76.3 screens with a console error, 18.4 on three re-reads. Open: S1, S2; S12 waits on P22, N5 on Dinis. Nothing to send.

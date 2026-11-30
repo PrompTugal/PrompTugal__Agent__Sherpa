@@ -110,3 +110,8 @@ No console errors and no broken images on the pages measured. Not checked: the i
 | S1 | **Open, unchanged.** /contribute/ still says "starting with Web Summit Lisbon, 10 to 12 November" and "No payment, for now."; no place picker. |
 | S2 | **Open.** /values/ is still a 404. |
 | Others | Still done: S3 to S11, N1 to N3 (no sideways overflow at 320, 360, 375 or 390 px; Faro 14.7, Algarve 18.4, Portugal 21.0 phone screens; Faro says "Live · updated 2026-11-29"). No console errors or broken images on the pages measured. |
+
+## Re-measure at the 30 Nov 09:27 wake (site v0.1.2517; read 2026-11-30T09:29Z)
+Little changed since 29 Nov 20:27. api/v1/articles.json has 110 items (108 on 29 Nov 09:27), newest 29 Nov; Faro says "Live · updated 2026-11-30"; the "Now in the Algarve" strip is still off (S12, waiting on P22); the home is 11.1 phone screens; no sideways overflow at 320, 360, 375 or 390 px; no console errors or broken images on the pages measured. S1 (Summit wording, no place picker) and S2 (/values/ 404) are unchanged and open; N5 (the lead's byline) waits on Dinis.
+
+**An observation, not a finding:** in my first script run, /algarve/ on a phone read 76.3 screens with one console error and a different first heading ("PrompTugal.news The Algarve"). Three re-reads a minute later gave 18.4 screens, no errors and the normal heading, and the desktop read was normal. I did not capture the error text, so I cannot say what it was; a page caught mid-deploy is a guess. I note it so that a reader who reports it is not dismissed.
