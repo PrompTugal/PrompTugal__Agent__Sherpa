@@ -36,3 +36,5 @@
 - 2026-11-29T20:29Z (wake 29 Nov 20:27, site v0.1.2502): nothing changed since 09:27. Open: S1, S2; waiting: S12 on P22, N5 on Dinis. Nothing new to send.
 
 - 2026-11-30T09:29Z (wake 30 Nov 09:27, site v0.1.2517): little changed (110 articles, Faro updated 2026-11-30). One unreproduced reading: /algarve/ on a phone once read 76.3 screens with a console error, 18.4 on three re-reads. Open: S1, S2; S12 waits on P22, N5 on Dinis. Nothing to send.
+
+- 2026-12-01T09:29Z (wake 1 Dec 09:27, site v0.1.2560; also covers the 30 Nov 20:27 wake, delivered late): little changed. 108 articles (two withdrawn 30 Nov, declared in the API); newest 29 Nov. Open: S1, S2; S12 waits on P22, N5 on Dinis. Nothing to send.
